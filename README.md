@@ -5,7 +5,6 @@ Project Overview
 This repository contains a data analytics project that uses the Apriori algorithm to analyze transactional retail data. The goal is to uncover meaningful item associations and recommend complementary products based on customer purchasing patterns.
 
 Methodology
-
 • Represented transaction data as item lists
 • Converted data into a one-hot encoded format
 • Applied the Apriori algorithm to identify frequent itemsets
